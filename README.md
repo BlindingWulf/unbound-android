@@ -8,6 +8,7 @@ Unbound is a messenger for people who are near each other. It sends messages, ph
 
 - **Texts, photos and voice memos** to friends near you, one to one or in a group
 - **Profile pictures** you choose in Profile. Friends you chat with save a copy on their devices. Both devices need a compatible version.
+- **Local names** you can set or reset on another person's profile. These names stay on this phone.
 - **Local pictures** for other people. Open their profile and choose **Set local picture**. Only you see it on this phone. **Reset picture** restores their current picture or initials.
 - **Message notifications** with a Reply button. Tap a notification to open that chat, or reply right there.
 - **Voice calls** over Wi-Fi or Bluetooth
@@ -50,7 +51,7 @@ At least one of the two needs Android 12 or newer. Older versions ask for your l
 - **Not checked from outside:** no independent expert has looked at it yet.
 - It has no ads and no tracking, and it asks for no location.
 
-**Updating to 0.1.3?** Install the new APK over the old one to keep your chats. A later storage upgrade will require a fresh install and adding each other again. So please keep nothing in it that you want to keep.
+**Updating to 0.1.4?** Install the new APK over the old one to keep your chats. A later storage upgrade will require a fresh install and adding each other again. So please keep nothing in it that you want to keep.
 
 ## Permissions
 
