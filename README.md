@@ -7,6 +7,7 @@ Unbound is a messenger for people who are near each other. It sends messages, ph
 ## What it does
 
 - **Texts, photos and voice memos** to friends near you, one to one or in a group
+- **Message notifications** with a Reply button. Tap a notification to open that chat, or reply right there.
 - **Voice calls** over Wi-Fi or Bluetooth
 - **Video calls** when both phones are on the same Wi-Fi. Where the Wi-Fi keeps phones apart, as in many hotels, an Android phone can open a direct link that an iPhone joins
 - **Four in a Row** with a friend
@@ -47,7 +48,7 @@ At least one of the two needs Android 12 or newer. Older versions ask for your l
 - **Not checked from outside:** no independent expert has looked at it yet.
 - It has no ads and no tracking, and it asks for no location.
 
-**The next version will start with empty chats.** You will have to delete this version first, install the new one, and add each other again. So please keep nothing in it that you want to keep.
+**Updating from 0.1 to 0.1.1?** Install the new APK over the old one to keep your chats. A later storage upgrade will require a fresh install and adding each other again. So please keep nothing in it that you want to keep.
 
 ## Permissions
 
@@ -60,7 +61,7 @@ At least one of the two needs Android 12 or newer. Older versions ask for your l
 
 ## What was tested
 
-This version was tried on one Moto G Power 2026 together with one iPhone 17 Pro Max: adding each other, texts, a photo, a voice call, a video call and Four in a Row. Two Android phones were tried only on emulators so far: adding each other, texts, a photo and a voice call. Other phones may behave differently.
+The original 0.1 version was tried on one Moto G Power 2026 together with one iPhone 17 Pro Max: adding each other, texts, a photo, a voice call, a video call and Four in a Row. Two Android phones were tried only on emulators so far: adding each other, texts, a photo and a voice call. Other phones may behave differently.
 
 ## iPhone
 
