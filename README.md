@@ -7,6 +7,7 @@ Unbound is a messenger for people who are near each other. It sends messages, ph
 ## What it does
 
 - **Texts, photos, videos, files and voice memos** to friends near you, one to one or in a group. Take a photo or video right from the chat, pick up to ten things at once, and add a comment
+- **Very small voice memos**, if you choose it: with the setting "Smallest" a clear memo of 10 seconds takes about 2 KB. The voice is rebuilt from very little data, so words can be wrong, and the memo says so
 - **Drawings** with your finger
 - **Send later**: write now, and it goes out at the time you choose if your phone is on
 - **Replies, reactions, corrections** of what you sent, **Undo Send**, and three dots while somebody is typing
@@ -59,7 +60,7 @@ At least one of the two needs Android 12 or newer. Older versions ask for your l
 - **Not checked from outside:** no independent expert has looked at it yet.
 - It has no ads and no tracking, and it asks for no location.
 
-**Updating to 0.1.8?** Install the new APK over the old one to keep your chats. Both people need 0.1.8 for everything that is new. A later storage upgrade may still require a fresh install and adding each other again. So please keep nothing in it that you want to keep.
+**Updating to 0.1.9?** Install the new APK over the old one to keep your chats. Both people need 0.1.9 for the small voice memos. Friends with 0.1.7 or 0.1.8 go on getting memos that their app can open. A later storage upgrade may still require a fresh install and adding each other again. So please keep nothing in it that you want to keep.
 
 ## Permissions
 
@@ -75,9 +76,9 @@ At least one of the two needs Android 12 or newer. Older versions ask for your l
 
 ## What was tested
 
-Tried between one Moto G Power 2026 and one iPhone 17 Pro Max over Bluetooth, in one room. With 0.1.7: texts, replies, corrections, photos, drawings, a game, an event, and Send later. With test versions of 0.1.8: adding a friend with the 12 digits, a text, a photo, a drawing, reactions, eight of the twelve effects, sealed messages, and voice calls over Bluetooth.
+Tried between one Moto G Power 2026 and one iPhone 17 Pro Max over Bluetooth, in one room. With 0.1.7: texts, replies, corrections, photos, drawings, a game, an event, and Send later. With test versions of 0.1.8: adding a friend with the 12 digits, a text, a photo, a drawing, reactions, eight of the twelve effects, sealed messages, and voice calls over Bluetooth. With a test version of 0.1.9: voice memos at three sizes in both directions, made from a recorded voice.
 
-**Only tried on emulators or in simulations:** two Android phones, groups, videos, calls over Wi-Fi, sharing the screen, Undo Send, words that move, and messages that a friend carries to somebody else. Friends far away through Tailscale and scanning a code with a real camera were not tried between real phones. Updating from 0.1.7 kept the chats on an emulator. Other phones may behave differently.
+**Only tried on emulators or in simulations:** two Android phones, groups, videos, calls over Wi-Fi, sharing the screen, Undo Send, words that move, and messages that a friend carries to somebody else. Friends far away through Tailscale and scanning a code with a real camera were not tried between real phones. Nobody has spoken a very small voice memo into a real microphone or judged by ear how it sounds yet. Updating from 0.1.8 kept the chats on an emulator. Other phones may behave differently.
 
 **Known faults**
 
