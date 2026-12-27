@@ -1,19 +1,21 @@
 # Unbound for Android
 
-Unbound is a messenger for people who are near each other. It sends messages, photos, voice memos and games straight from phone to phone over Bluetooth. There is no account, no phone number and no server, and messages need no internet.
+Unbound is a messenger for people who are near each other. It sends messages, photos, videos, files and games straight from phone to phone over Bluetooth. There is no account, no phone number and no server, and messages need no internet.
 
 **This is an early test version.** Expect faults, and do not rely on it for anything important yet.
 
 ## What it does
 
-- **Texts, photos and voice memos** to friends near you, one to one or in a group
-- **Profile pictures** you choose in Profile. Friends you chat with save a copy on their devices. Both devices need a compatible version.
-- **Local names** you can set or reset on another person's profile. These names stay on this phone.
-- **Local pictures** for other people. Open their profile and choose **Set local picture**. Only you see it on this phone. **Reset picture** restores their current picture or initials.
-- **Message notifications** with a Reply button. Tap a notification to open that chat, or reply right there.
+- **Texts, photos, videos, files and voice memos** to friends near you, one to one or in a group. Take a photo or video right from the chat, pick up to ten things at once, and add a comment
+- **Drawings** with your finger
+- **Send later**: write now, and it goes out at the time you choose if your phone is on
+- **Replies, reactions, corrections** of what you sent, and three dots while somebody is typing
+- **Events**: a calendar you share with a friend or a group, with who is coming, notes and reminders
+- **Games**: 19 of them, most with a friend or against the computer, among them Chess, Checkers, 8 Ball, Sea Battle, Four in a Row and Last Card, which 2 to 8 people can play in a group
 - **Voice calls** over Wi-Fi or Bluetooth
 - **Video calls** when both phones are on the same Wi-Fi. Where the Wi-Fi keeps phones apart, as in many hotels, an Android phone can open a direct link that an iPhone joins
-- **Four in a Row** with a friend
+- **Your own look**: ten colors for your messages, profile pictures, and names and pictures for other people that only you see
+- **Message notifications** with a Reply button, with or without the message text
 - **Photo as text**: turns a small photo into text that you can send with another messenger, and back
 
 ## What it does not do
@@ -51,7 +53,7 @@ At least one of the two needs Android 12 or newer. Older versions ask for your l
 - **Not checked from outside:** no independent expert has looked at it yet.
 - It has no ads and no tracking, and it asks for no location.
 
-**Updating to 0.1.4?** Install the new APK over the old one to keep your chats. A later storage upgrade will require a fresh install and adding each other again. So please keep nothing in it that you want to keep.
+**Updating to 0.1.7?** Install the new APK over the old one to keep your chats. Both people need 0.1.7 for everything that is new. A later storage upgrade may still require a fresh install and adding each other again. So please keep nothing in it that you want to keep.
 
 ## Permissions
 
@@ -59,12 +61,20 @@ At least one of the two needs Android 12 or newer. Older versions ask for your l
 |---|---|
 | Nearby devices | Finding your friends' phones over Bluetooth |
 | Microphone | Calls and voice memos |
-| Camera | Video calls |
-| Notifications | Messages, and ringing when somebody calls |
+| Camera | Video calls, and photos and videos you take in a chat |
+| Notifications | Messages, reminders of events, and ringing when somebody calls |
+| Exact alarms (no question) | Send later and reminders, on time |
+| Start with the phone (no question) | Setting those alarms again after a restart |
 
 ## What was tested
 
-The original 0.1 version was tried on one Moto G Power 2026 together with one iPhone 17 Pro Max: adding each other, texts, a photo, a voice call, a video call and Four in a Row. Two Android phones were tried only on emulators so far: adding each other, texts, a photo and a voice call. Other phones may behave differently.
+Version 0.1.7 was tried on one Moto G Power 2026 with one iPhone 17 Pro Max over Bluetooth, in one room: texts, replies, corrections, photos, drawings, a game, an event, and Send later. Nothing was lost. Two Android phones, groups and videos were tried only on emulators or in simulations. Updating from 0.1.4 kept the chats on an emulator. Other phones may behave differently.
+
+**Known faults**
+
+- A photo usually takes about 4 seconds over Bluetooth. In one evening it took 32 seconds, perhaps because the phone was connected to a second one at the same time. We do not know for sure yet.
+- Videos and files can be up to 31 MB, and over Bluetooth a large one takes many minutes.
+- In a group game everybody waits for whoever's turn it is. Nobody can be skipped yet.
 
 ## iPhone
 
