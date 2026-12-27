@@ -13,10 +13,11 @@ Unbound is a messenger for people who are near each other. It sends messages, ph
 - **Replies, reactions, corrections** of what you sent, **Undo Send**, and three dots while somebody is typing
 - **Message effects**: hold the send button for Slam, Loud, Gentle, Invisible Ink, Balloons, Confetti, Fireworks and five more, or let single words move
 - **Events**: a calendar you share with a friend or a group, with who is coming, notes and reminders
-- **Games**: 20 of them, most with a friend or against the computer, among them Chess, Checkers, 8 Ball, Sea Battle, Four in a Row and Last Card, which 2 to 8 people can play in a group
+- **Games**: 20 of them, most with a friend or against the computer, among them Chess, Checkers, Corner Pocket, Hidden Fleet, Drop Four and Last Card, which 2 to 8 people can play in a group
 - **Voice calls** over Wi-Fi or Bluetooth
 - **Video calls** when both phones are on the same Wi-Fi, where you can also share your screen. Where the Wi-Fi keeps phones apart, as in many hotels, an Android phone can open a direct link that an iPhone joins
 - **Your own look**: ten colors for your messages, profile pictures, and names and pictures for other people that only you see
+- **Blocking**: somebody you block cannot message you or ask to be added again, and what they write in shared groups is hidden from you. You can take it back in the settings
 - **Message notifications** with a Reply button, with or without the message text
 - **Sealed messages through another app**: Unbound locks a message so that only your friend can read it, and you send it with any messenger you like
 - **Friends who are far away**, if both of you use Tailscale's own app. This is off until you switch it on in the settings
@@ -60,7 +61,7 @@ At least one of the two needs Android 12 or newer. Older versions ask for your l
 - **Not checked from outside:** no independent expert has looked at it yet.
 - It has no ads and no tracking, and it asks for no location.
 
-**Updating to 0.1.9?** Install the new APK over the old one to keep your chats. Both people need 0.1.9 for the small voice memos. Friends with 0.1.7 or 0.1.8 go on getting memos that their app can open. A later storage upgrade may still require a fresh install and adding each other again. So please keep nothing in it that you want to keep.
+**Updating to 0.1.10?** Install the new APK over the old one to keep your chats. Both people need 0.1.9 or newer for the small voice memos. Friends with 0.1.7 or 0.1.8 go on getting memos that their app can open. A later storage upgrade may still require a fresh install and adding each other again. So please keep nothing in it that you want to keep.
 
 ## Permissions
 
@@ -76,9 +77,9 @@ At least one of the two needs Android 12 or newer. Older versions ask for your l
 
 ## What was tested
 
-Tried between one Moto G Power 2026 and one iPhone 17 Pro Max over Bluetooth, in one room. With 0.1.7: texts, replies, corrections, photos, drawings, a game, an event, and Send later. With test versions of 0.1.8: adding a friend with the 12 digits, a text, a photo, a drawing, reactions, eight of the twelve effects, sealed messages, and voice calls over Bluetooth. With a test version of 0.1.9: voice memos at three sizes in both directions, made from a recorded voice.
+Tried between one Moto G Power 2026 and one iPhone 17 Pro Max over Bluetooth, in one room. With 0.1.7: texts, replies, corrections, photos, drawings, a game, an event, and Send later. With test versions of 0.1.8: adding a friend with the 12 digits, a text, a photo, a drawing, reactions, eight of the twelve effects, sealed messages, and voice calls over Bluetooth. With a test version of 0.1.9: voice memos at three sizes in both directions, made from a recorded voice. **0.1.10 has not run on a real phone yet.** Its screens were tried in a simulated Android 10.
 
-**Only tried on emulators or in simulations:** two Android phones, groups, videos, calls over Wi-Fi, sharing the screen, Undo Send, words that move, and messages that a friend carries to somebody else. Friends far away through Tailscale and scanning a code with a real camera were not tried between real phones. Nobody has spoken a very small voice memo into a real microphone or judged by ear how it sounds yet. Updating from 0.1.8 kept the chats on an emulator. Other phones may behave differently.
+**Only tried on emulators or in simulations:** two Android phones, groups, videos, calls over Wi-Fi, sharing the screen, Undo Send, words that move, and messages that a friend carries to somebody else. Friends far away through Tailscale and scanning a code with a real camera were not tried between real phones. Nobody has spoken a very small voice memo into a real microphone or judged by ear how it sounds yet. Updating from 0.1.8 to 0.1.9 kept the chats on an emulator. For 0.1.10 only the part that stores the chats was tried: it opened chats of 0.1.9 with every message. Other phones may behave differently.
 
 **Known faults**
 
